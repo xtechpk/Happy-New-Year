@@ -215,7 +215,7 @@ function AppContent() {
         </main>
         <footer className="site-footer">
           <a aria-label="Happy New Year 2027 home" className="footer-brand" href="#home">
-            <img alt="" height="34" src="/brand-mark.svg" width="34" />
+            <img alt="" height="34" src="/happy-new-year-logo-enterprise.svg" width="34" />
             <span>
               HAPPY NEW YEAR <small>2027</small>
             </span>

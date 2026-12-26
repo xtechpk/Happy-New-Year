@@ -269,7 +269,7 @@ export function WishExperience({ onToast }: WishExperienceProps) {
               >
                 <div className="card-frame" aria-hidden="true" />
                 <div className="card-branding" aria-hidden="true">
-                  <img alt="" height="34" src="/brand-mark.svg" width="34" />
+                  <img alt="" height="34" src="/happy-new-year-logo-enterprise.svg" width="34" />
                   <span>
                     HAPPY NEW YEAR
                     <small>PERSONAL GREETING</small>

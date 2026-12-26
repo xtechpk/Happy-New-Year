@@ -65,7 +65,13 @@ export function Hero({
       </div>
       <header className="top-controls">
         <a className="brand-mark" href="#home" aria-label="Happy New Year home">
-          <img alt="" className="brand-logo" height="42" src="/brand-mark.svg" width="42" />
+          <img
+            alt=""
+            className="brand-logo"
+            height="42"
+            src="/happy-new-year-logo-enterprise.svg"
+            width="42"
+          />
           <span className="brand-copy">
             <span className="brand-name">HAPPY NEW YEAR</span>
             <span className="brand-year">CELEBRATION · 2027</span>
