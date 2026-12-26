@@ -1407,14 +1407,19 @@ textarea:focus-visible {
 
 .resolution-wall {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(160px, 205px));
   gap: 12px;
+  justify-content: center;
+  margin-inline: auto;
+  max-width: 1120px;
 }
 
 .sticky-note {
   position: relative;
   display: flex;
-  min-height: 104px;
+  width: 100%;
+  min-width: 0;
+  min-height: 96px;
   align-items: center;
   justify-content: center;
   border: 1px solid rgb(67 43 23 / 13%);
@@ -1472,6 +1477,24 @@ textarea:focus-visible {
   background: rgb(255 255 255 / 34%);
   color: #392b31;
   cursor: pointer;
+}
+
+@media (max-width: 520px) {
+  .resolution-form {
+    flex-direction: column;
+  }
+
+  .resolution-form .button {
+    width: 100%;
+  }
+
+  .resolution-wall {
+    grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 205px));
+  }
+
+  .sticky-note {
+    min-height: 92px;
+  }
 }
 
 .site-footer {
