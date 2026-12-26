@@ -1407,76 +1407,75 @@ textarea:focus-visible {
 
 .resolution-wall {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 205px));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 12px;
-  justify-content: center;
   margin-inline: auto;
   max-width: 1120px;
 }
 
-.sticky-note {
+.resolution-card {
   position: relative;
-  display: flex;
   width: 100%;
   min-width: 0;
-  min-height: 96px;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgb(67 43 23 / 13%);
-  border-radius: 5px 5px 15px 5px;
-  padding: 24px 15px 14px;
-  box-shadow: 0 12px 22px rgb(32 20 48 / 12%);
-  color: #392b31;
+  border: 1px solid rgb(23 17 47 / 10%);
+  border-radius: 13px;
+  padding: 22px 48px 22px 22px;
+  background: #fffdf9;
+  box-shadow: 0 4px 14px rgb(23 17 47 / 6%);
+  color: #17112f;
+  transition:
+    translate 200ms ease,
+    box-shadow 200ms ease;
 }
 
-.sticky-note-0 {
-  background: #ffe3a7;
+.resolution-card::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  border-radius: 13px 0 0 13px;
+  background: linear-gradient(180deg, #7c3aed, #ec4899);
+  content: '';
 }
 
-.sticky-note-1 {
-  background: #ffd3e4;
+.resolution-card:hover {
+  translate: 0 -2px;
+  box-shadow: 0 8px 20px rgb(23 17 47 / 10%);
 }
 
-.sticky-note-2 {
-  background: #d7efff;
-}
-
-.sticky-note-3 {
-  background: #d9f2d5;
-}
-
-.sticky-note p {
+.resolution-card-text {
   margin: 0;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1rem;
-  letter-spacing: 0.015em;
+  font-size: 18px;
   line-height: 1.5;
   overflow-wrap: anywhere;
-  text-align: center;
-}
-
-.note-pin {
-  position: absolute;
-  top: 8px;
-  left: 50%;
-  color: rgb(83 54 74 / 70%);
-  font-size: 0.8rem;
-  transform: translateX(-50%);
+  text-align: left;
 }
 
 .note-remove {
   position: absolute;
-  top: 5px;
-  right: 5px;
+  top: 10px;
+  right: 10px;
   display: grid;
-  width: 44px;
-  height: 44px;
+  width: 32px;
+  height: 32px;
   place-items: center;
   border: 0;
   border-radius: 50%;
-  background: rgb(255 255 255 / 34%);
-  color: #392b31;
+  background: transparent;
+  color: #777481;
   cursor: pointer;
+  transition: color 200ms ease;
+}
+
+.note-remove:hover {
+  color: #17112f;
+}
+
+.note-remove:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
 }
 
 @media (max-width: 520px) {
@@ -1492,9 +1491,6 @@ textarea:focus-visible {
     grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 205px));
   }
 
-  .sticky-note {
-    min-height: 92px;
-  }
 }
 
 .site-footer {

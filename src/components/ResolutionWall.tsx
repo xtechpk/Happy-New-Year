@@ -90,14 +90,10 @@ export function ResolutionWall({ onToast }: ResolutionWallProps) {
         <p className="resolution-empty">Abhi koi resolution nahi.</p>
       ) : (
         <div className="resolution-wall" aria-live="polite">
-          {resolutions.map((resolution, index) => (
+          {resolutions.map((resolution) => (
             <motion.article
-              animate={
-                reducedMotion
-                  ? { opacity: 1, scale: 1, rotate: 0 }
-                  : { opacity: 1, scale: 1, rotate: index % 2 === 0 ? -1.5 : 1.5 }
-              }
-              className={`sticky-note sticky-note-${index % 4}`}
+              animate={{ opacity: 1, scale: 1 }}
+              className="resolution-card"
               initial={reducedMotion ? false : { opacity: 0, scale: 0.84 }}
               key={resolution.id}
               layout={!reducedMotion}
@@ -110,10 +106,7 @@ export function ResolutionWall({ onToast }: ResolutionWallProps) {
               >
                 <X size={16} aria-hidden="true" />
               </button>
-              <span className="note-pin" aria-hidden="true">
-                ✦
-              </span>
-              <p>{resolution.text}</p>
+              <p className="resolution-card-text">{resolution.text}</p>
             </motion.article>
           ))}
         </div>
