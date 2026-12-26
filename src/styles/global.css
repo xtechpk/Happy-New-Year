@@ -1435,7 +1435,7 @@ textarea:focus-visible {
   left: 0;
   width: 4px;
   border-radius: 13px 0 0 13px;
-  background: linear-gradient(180deg, #7c3aed, #ec4899);
+  background: linear-gradient(180deg, #bc267b, #864fe0 60%, #d383b3);
   content: '';
 }
 
@@ -1485,10 +1485,6 @@ textarea:focus-visible {
 
   .resolution-form .button {
     width: 100%;
-  }
-
-  .resolution-wall {
-    grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 205px));
   }
 
 }
